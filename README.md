@@ -5,18 +5,18 @@
 <br/>
 
 <a href="https://nvv-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_PORTFOLIO-7957FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-7957FF?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/nakshatravijayvargi/">
-<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:nakshatra.vijay.vargi27@gmail.com">
-<img src="https://img.shields.io/badge/LET'S_TALK-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=750&lines=Turning+ideas+into+working+products.;Exploring+Artificial+Intelligence.;Building+with+curiosity+and+purpose.;Think.+Build.+Experiment.+Repeat." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=750&lines=Turning+ideas+into+working+products.;Exploring+Artificial+Intelligence.;Building+with+curiosity+and+purpose.;Think.+Build.+Experiment.+Repeat." alt="Animated introduction" />
 
 </div>
 
@@ -42,11 +42,11 @@ I believe in learning by building, experimenting and continuously improving.
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://raw.githubusercontent.com/Nakshatravijayvargi/Nakshatravijayvargi/main/assets/github.portrait.jpg" width="240" alt="Nakshatra Vijay Vargi presenting REVA" />
+<img src="./assets/github.portrait.jpg" width="260" alt="Nakshatra Vijay Vargi presenting the REVA project" />
 
 <br/><br/>
 
-<sub>Building. Presenting. Experimenting.</sub>
+<strong>Building. Presenting. Experimenting.</strong>
 
 </td>
 </tr>
@@ -73,7 +73,7 @@ I believe in learning by building, experimenting and continuously improving.
 <td align="center" width="33%">
 
 <h1>2029</h1>
-<strong>Graduation</strong>
+<strong>Expected Graduation</strong>
 
 </td>
 </tr>
@@ -87,7 +87,7 @@ I believe in learning by building, experimenting and continuously improving.
 
 ## 🚀 SELECTED PROJECTS
 
-A collection of things I've built, researched and experimented with.
+Things I've built, researched and experimented with.
 
 <table>
 <tr>
@@ -101,6 +101,7 @@ A collection of things I've built, researched and experimented with.
 An independently developed weather intelligence application bringing weather information into a clean, interactive interface.
 
 **What I built**
+
 - Interactive Streamlit dashboard
 - Open-Meteo API integration
 - Weather information retrieval
@@ -129,6 +130,7 @@ An independently developed weather intelligence application bringing weather inf
 A wearable-focused research project exploring real-time Indian Sign Language translation.
 
 **My contributions**
+
 - First-person dataset recording for alphabets and numbers
 - Dataset development under varied recording conditions
 - Research manuscript collaboration
@@ -154,6 +156,7 @@ A wearable-focused research project exploring real-time Indian Sign Language tra
 A hackathon prototype exploring communication support for people with aphasia.
 
 **My contributions**
+
 - Sign recognition and isolation functionality
 - Computer vision experimentation
 - Contribution to prototype development
@@ -176,6 +179,7 @@ A hackathon prototype exploring communication support for people with aphasia.
 An IoT-based prototype designed to address overflowing dustbins through automated monitoring.
 
 **Project highlights**
+
 - Ultrasonic waste-level detection
 - Automated touchless lid mechanism
 - Servo motor integration
@@ -219,8 +223,6 @@ An IoT-based prototype designed to address overflowing dustbins through automate
 
 ## 🧭 THE LEARNING JOURNEY
 
-<div align="center">
-
 <table>
 <tr>
 
@@ -262,8 +264,6 @@ An IoT-based prototype designed to address overflowing dustbins through automate
 </tr>
 </table>
 
-</div>
-
 *Always learning, experimenting and moving forward. This roadmap reflects my learning journey, not claimed professional proficiency.*
 
 ---
@@ -280,7 +280,7 @@ An IoT-based prototype designed to address overflowing dustbins through automate
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/OPEN_SOURCE-Exploring_&_Building-7957FF?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/OPEN_SOURCE-Exploring%20%26%20Building-7957FF?style=for-the-badge&logo=github&logoColor=white" />
 
 </div>
 
