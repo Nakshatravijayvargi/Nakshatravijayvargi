@@ -1,173 +1,197 @@
 <div align="center">
 
-<h1>Nakshatra Vijay Vargi</h1>
+# Nakshatra Vijay Vargi
 
-<p>
-Building intelligent technology that improves everyday life.
-</p>
+### Building Intelligent Technology That Improves Everyday Life.
 
-<p>
-AI • Machine Learning • IoT • Computer Vision
-</p>
+**AI • Machine Learning • IoT • Computer Vision • Software Development**
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+AI+Products;Creating+IoT+Solutions;Learning+Every+Day;Always+Building..." />
+B.Tech CSE (AI & ML) | Woxsen University  
+CGPA: 8.60 | Semester 3 SGPA: 9.04
 
-<br>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+AI+Products;Creating+IoT+Solutions;Exploring+Computer+Vision;Learning+Every+Day;Always+Building..." alt="Typing SVG" />
 
-<a href="https://github.com/Nakshatravijayvargi">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<br/>
+
+<a href="https://nvv-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=vercel" />
+</a>
+<a href="https://www.linkedin.com/in/nakshatravijayvargi/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:nakshatra.vijay.vargi27@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
 </a>
 
-<a href="www.linkedin.com/in/nakshatravijayvargi">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Computer Science Engineering student specialising in Artificial Intelligence and Machine Learning at Woxsen University.
+
+I enjoy building practical solutions, experimenting with emerging technologies, and exploring how intelligent systems can solve real-world problems.
+
+- 🎓 B.Tech CSE (AI & ML), Woxsen University
+- 📊 Current CGPA: 8.60
+- 🧠 Interested in AI, Machine Learning and Computer Vision
+- 🔬 Exploring research and accessibility-focused technology
+- 💻 Building applications using Python and modern web technologies
+- 🎯 Working towards becoming an AI Engineer
+
+---
+
+## 🚀 Building Products That Matter
+
+### 🌦️ ATMOS | Weather Intelligence Dashboard
+
+An independently developed weather intelligence dashboard providing weather information through an interactive interface.
+
+**My Work:**
+- Built the application independently.
+- Integrated the Open-Meteo weather API.
+- Developed an interactive Streamlit dashboard.
+- Deployed the application publicly.
+
+**Tech Stack:** `Python` `Streamlit` `REST API` `Open-Meteo`
+
+🔗 [Explore ATMOS](https://atmos-weather-intelligence.streamlit.app/)
+
+---
+
+### 🤟 VoxEra | Indian Sign Language Translation
+
+A wearable-focused research project exploring real-time Indian Sign Language translation.
+
+**My Contributions:**
+- First-person dataset recording for alphabets and numbers.
+- Dataset development under varied recording conditions.
+- Research manuscript collaboration.
+- Co-inventor contribution to related ongoing patent work.
+
+**Focus:** `Computer Vision` `Indian Sign Language` `Dataset Development` `Wearable AI`
+
+---
+
+### 🧩 KinConnect | Accessibility-Focused Communication
+
+A hackathon prototype developed at Udgam Tensor v2.0, Woxsen University, exploring communication support for people with aphasia.
+
+**My Contributions:**
+- Worked on sign recognition and isolation functionality.
+- Explored computer vision applications for accessibility.
+- Contributed to the prototype development.
+
+**Focus:** `AI` `Computer Vision` `Accessibility`
+
+---
+
+### ♻️ REVA | Smart Waste Management
+
+An IoT-based smart waste-management prototype designed to address overflowing dustbins through automated monitoring.
+
+**Highlights:**
+- Automatic touchless lid mechanism.
+- Ultrasonic waste-level detection.
+- Servo motor integration.
+- Administrative monitoring dashboard.
+
+**Tech Stack:** `Arduino Uno` `HC-SR04` `Servo Motor` `IoT`
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java" />
+</p>
+
+### Web Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs" />
+</p>
+
+### Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino" />
+</p>
+
+**Additional Technologies:** NumPy, Streamlit, REST APIs, Open-Meteo API.
+
+---
+
+## 📚 Currently Exploring
+
+| Currently Learning | Next on the Roadmap | Future Exploration |
+|---|---|---|
+| Python OOP | Pandas | Generative AI |
+| Machine Learning Coursework | Matplotlib & Seaborn | Large Language Models |
+| Python Programming | Statistics & Probability | RAG |
+| APIs | ML Algorithms | Agentic AI |
+| Problem Solving | Model Evaluation | MLOps |
+
+*Learning is a continuous process. This section reflects my current roadmap, not claimed proficiency.*
+
+---
+
+## 📊 GitHub Insights
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Nakshatravijayvargi&show_icons=true&theme=transparent&hide_border=true" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nakshatravijayvargi&layout=compact&theme=transparent&hide_border=true" />
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Nakshatravijayvargi&theme=transparent&hide_border=true" />
+
+</div>
+
+---
+
+## 🎵 Beyond Code
+
+Not everything happens behind a screen.
+
+Outside programming, I enjoy:
+
+- 🎶 Learning and playing the flute.
+- 📷 Photography and creative experimentation.
+- 🏏 Sports and discovering new interests.
+- 💡 Exploring ideas and building things from scratch.
+
+I believe curiosity and creativity are just as important as technical knowledge.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always open to connecting with fellow developers, exploring ideas, collaborating on projects and learning from others.
+
+<div align="center">
+
+<a href="https://nvv-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Personal%20Portfolio-Visit-black?style=for-the-badge&logo=vercel" />
+</a>
+
+<a href="https://github.com/Nakshatravijayvargi">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/nakshatravijayvargi/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="mailto:nakshatra.vijay.vargi27@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Say%20Hello-red?style=for-the-badge&logo=gmail" />
 </a>
 
-<br><br>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Nakshatravijayvargi&style=flat-square"/>
-
-</div>
-
----
-
-# Building Products That Matter
-
-I enjoy solving real-world problems through **Artificial Intelligence**, **Machine Learning**, **IoT**, and **Human-Centered Design**.
-
-My projects focus on improving sustainability, accessibility, and everyday life through thoughtful engineering.
-
----
-
-# Featured Work
-
-## REVA — *Reviving Earth, One Throw at a Time*
-
-<p align="center">
-<img src="./assets/reva.png" width="850">
-</p>
-
-A smart IoT-powered waste management platform designed to eliminate overflowing bins through proactive, real-time monitoring.
-
-### Highlights
-
-- Automatic touchless lid using ultrasonic hand detection
-- Real-time fill-level monitoring
-- Smart alerts at 85% capacity
-- Live dashboard for monitoring multiple bins
-- Built from scratch using Arduino and embedded hardware
-
-**Tech**
-
-`Arduino`
-`IoT`
-`Ultrasonic Sensors`
-`Servo Motor`
-`Embedded Systems`
-
----
-
-## KinConnect — *AI-Powered Communication for Stroke Survivors*
-
-<p align="center">
-<img src="./assets/kinconnect.png" width="850">
-</p>
-
-A hands-free communication platform designed for stroke survivors living with aphasia and motor tremors.
-
-Built during a 24-hour hackathon using computer vision and generative AI.
-
-### Highlights
-
-- Head tracking using MediaPipe
-- Blink-to-click interaction
-- Tremor-resistant cursor
-- Gemini-powered adaptive interface
-- Wearable smart band concept
-
-**Tech**
-
-`React`
-`Supabase`
-`Gemini 2.0 Flash`
-`MediaPipe`
-`Computer Vision`
-
----
-
-## Voxera *(In Development)*
-
-An AI-powered wearable communication assistant focused on making conversations more accessible through intelligent multimodal interaction.
-
-Current focus:
-
-- Speech Intelligence
-- Wearable Computing
-- AI Agents
-- Accessibility
-
----
-
-# Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode,arduino,react,supabase&theme=dark"/>
-
-</p>
-
----
-
-# Currently Exploring
-
-- Machine Learning
-- Artificial Intelligence
-- Computer Vision
-- Agentic AI
-- Full-Stack Development
-- Data Structures & Algorithms
-
----
-
-# GitHub Insights
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Nakshatravijayvargi&show_icons=true&hide_border=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nakshatravijayvargi&layout=compact&hide_border=true&theme=tokyonight"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Nakshatravijayvargi&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# Beyond Code
-
-Outside of programming, I'm passionate about building meaningful products, exploring emerging AI technologies, and continuously learning through hands-on projects.
-
----
-
-<div align="center">
-
-### Let's Connect
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+### THINK. BUILD. EXPERIMENT. REPEAT.
 
 </div>
