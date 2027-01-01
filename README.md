@@ -1,185 +1,295 @@
-<div align="center">
+\<div align="center">
 
-<img src="assets/nakshatra-github-portrait.jpg"
-     width="190"
-     alt="Nakshatra Vijay Vargi"
-     style="border-radius: 18px;" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:5429D8,45:7957FF,100:00C6FF&text=NAKSHATRA%20VIJAY%20VARGI&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20ENGINEERING%20STUDENT%20%7C%20DEVELOPER%20%7C%20BUILDER&descSize=15&descAlignY=59&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:5429D8,45:7957FF,100:00C6FF\&text=NAKSHATRA%20VIJAY%20VARGI\&fontSize=43\&fontColor=FFFFFF\&fontAlignY=38\&desc=AI%2FML%20ENGINEERING%20STUDENT%20%7C%20DEVELOPER%20%7C%20BUILDER\&descSize=15\&descAlignY=59\&animation=fadeIn)" />
 
-<br/><br/>
+\<br/>
 
-# NAKSHATRA VIJAY VARGI
+\<a href="[https://nvv-portfolio.vercel.app/](https://nvv-portfolio.vercel.app/)"> \<img src="[https://img.shields.io/badge/Explore%20My%20Portfolio-7957FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Explore%20My%20Portfolio-7957FF?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/nakshatravijayvargi/](https://www.linkedin.com/in/nakshatravijayvargi/)"> \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /> \</a> \<a href="mailto\:nakshatra.vijay.vargi27\@gmail.com"> \<img src="[https://img.shields.io/badge/Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Get%20in%20Touch-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-### AI/ML ENGINEERING STUDENT · DEVELOPER · BUILDER
+\<br/>\<br/>
 
-Building intelligent applications through code, experimentation and curiosity.
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=750&lines=Turning+ideas+into+working+products.;Exploring+Artificial+Intelligence.;Building+with+curiosity+and+purpose.;Learning.+Experimenting.+Growing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2800\&pause=900\&color=9B8CFF\&center=true\&vCenter=true\&width=750\&lines=Turning+ideas+into+working+products.;Exploring+Artificial+Intelligence.;Building+with+curiosity+and+purpose.;Learning.+Experimenting.+Growing)." alt="Animated introduction" />
 
-<br/>
+\</div>
 
-<a href="https://nvv-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-161616?style=for-the-badge" />
-</a>
-<a href="https://www.linkedin.com/in/nakshatravijayvargi/">
-  <img src="https://img.shields.io/badge/LINKEDIN-Connect-161616?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:nakshatra.vijay.vargi27@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-Get%20in%20Touch-161616?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+\<br/>
 
-<br/><br/>
+\<table>
+\<tr>
+\<td width="65%" valign="middle">
 
-Woxsen University · B.Tech Computer Science Engineering (AI & ML)
+## Hey, I'm Nakshatra 👋
 
-**CGPA 8.60** &nbsp; · &nbsp; **Semester 3 SGPA 9.04**
+I'm a Computer Science Engineering student specialising in **Artificial Intelligence and Machine Learning at Woxsen University**.
 
-</div>
+I enjoy turning ideas into working applications, experimenting with emerging technologies, and exploring how intelligent systems can solve real-world problems.
 
----
+Currently building my foundations in software development, data analysis and machine learning while working on practical projects.
 
-## ABOUT
+**My philosophy:** Think. Build. Experiment. Repeat.
 
-I'm a Computer Science Engineering student specialising in Artificial Intelligence and Machine Learning.
+\</td>
+\<td width="35%" align="center" valign="middle">
 
-I enjoy turning ideas into working applications, experimenting with emerging technologies and understanding how intelligent systems can address real-world problems.
+\<img src="[https://raw.githubusercontent.com/Nakshatravijayvargi/Nakshatravijayvargi/main/assets/github.portrait.jpg](https://raw.githubusercontent.com/Nakshatravijayvargi/Nakshatravijayvargi/main/assets/github.portrait.jpg)" width="240" alt="Nakshatra Vijay Vargi presenting the REVA project" />
 
-My experience includes independent software development, computer vision research, accessibility-focused prototypes and hardware-based experimentation.
+\<br/>
 
-Currently strengthening my foundations in programming, data analysis and machine learning.
+\<sub>Building, presenting and learning.\</sub>
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## SELECTED WORK
+## 🎓 THE ACADEMIC SIDE
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td align="center" width="33%">
 
-### ATMOS
+### 8.60
+
+**Current CGPA**
+
+\</td>
+\<td align="center" width="33%">
+
+### 9.04
+
+**Semester 3 SGPA**
+
+\</td>
+\<td align="center" width="33%">
+
+### 2029
+
+**Expected Graduation**
+
+\</td>
+\</tr>
+\</table>
+
+B.Tech Computer Science Engineering · Artificial Intelligence & Machine Learning
+Woxsen University
+
+---
+
+## 🚀 SELECTED PROJECTS
+
+Things I've worked on, experimented with and helped bring to life.
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>🌦️ ATMOS\</h3>
 
 **Weather Intelligence Dashboard**
 
-An independently developed weather dashboard providing weather information through an interactive interface.
+An independently developed weather intelligence dashboard that brings weather information into a clean, interactive interface.
 
-- Python and Streamlit
+**What I built**
+
+- Interactive Streamlit dashboard
 - Open-Meteo API integration
-- Independently developed and deployed
+- Weather information retrieval
+- Independent deployment
 
-[↗ View Live Project](https://atmos-weather-intelligence.streamlit.app/)
+\<br/>
 
-</td>
-<td width="50%" valign="top">
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/REST%20API-7957FF?style=flat-square](https://img.shields.io/badge/REST%20API-7957FF?style=flat-square)" />
 
-### VoxEra
+\<br/>\<br/>
+
+\<a href="[https://atmos-weather-intelligence.streamlit.app/](https://atmos-weather-intelligence.streamlit.app/)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20LIVE%20PROJECT-7957FF?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE%20LIVE%20PROJECT-7957FF?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>🤟 VoxEra\</h3>
 
 **Indian Sign Language Translation**
 
 A wearable-focused research project exploring real-time Indian Sign Language translation.
 
-- First-person dataset recording
+**My contributions**
+
+- First-person dataset recording for alphabets and numbers
+- Dataset development under varied recording conditions
 - Research manuscript collaboration
-- Contribution to related ongoing patent work
+- Co-inventor contribution to related ongoing patent work
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\<br/>
 
-### KinConnect
+\<img src="[https://img.shields.io/badge/Computer%20Vision-7957FF?style=flat-square](https://img.shields.io/badge/Computer%20Vision-7957FF?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Dataset%20Development-00A6A6?style=flat-square](https://img.shields.io/badge/Dataset%20Development-00A6A6?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Research-0077B5?style=flat-square](https://img.shields.io/badge/Research-0077B5?style=flat-square)" />
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>🧠 KinConnect\</h3>
 
 **Accessibility-Focused Communication**
 
 A hackathon prototype exploring communication support for people with aphasia.
 
-- Udgam Tensor v2.0
-- Sign recognition and isolation functionality
-- Computer vision experimentation
+**My contributions**
 
-</td>
-<td width="50%" valign="top">
+- Worked on sign recognition and isolation functionality
+- Explored computer vision for accessibility
+- Contributed to prototype development
 
-### REVA
+\<br/>
+
+\<img src="[https://img.shields.io/badge/AI-7957FF?style=flat-square](https://img.shields.io/badge/AI-7957FF?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Accessibility-00A6A6?style=flat-square](https://img.shields.io/badge/Accessibility-00A6A6?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Hackathon-FF9F43?style=flat-square](https://img.shields.io/badge/Hackathon-FF9F43?style=flat-square)" />
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>♻️ REVA\</h3>
 
 **Smart Waste Management**
 
 An IoT-based prototype designed to address overflowing dustbins through automated monitoring.
 
-- Arduino Uno
-- Ultrasonic sensing
-- Automated lid mechanism
-- Monitoring dashboard
+**Project highlights**
 
-</td>
-</tr>
-</table>
+- Ultrasonic waste-level detection
+- Automated touchless lid mechanism
+- Servo motor integration
+- Administrative monitoring dashboard
 
----
+\<br/>
 
-## TECHNOLOGIES
+\<img src="[https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=flat-square\&logo=arduino\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Embedded%20Systems-7957FF?style=flat-square](https://img.shields.io/badge/Embedded%20Systems-7957FF?style=flat-square)" />
+\<img src="[https://img.shields.io/badge/Automation-FF9F43?style=flat-square](https://img.shields.io/badge/Automation-FF9F43?style=flat-square)" />
 
-**Programming**
-
-Python · C · Java · C++
-
-**Development**
-
-HTML · CSS · JavaScript · React · Next.js · Streamlit
-
-**AI & Data**
-
-NumPy · Machine Learning Fundamentals · Computer Vision
-
-**Tools**
-
-Git · GitHub · VS Code · REST APIs · Arduino
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## CURRENTLY EXPLORING
+## ⚡ TECHNOLOGIES & TOOLS
 
-| LEARNING NOW | NEXT UP | FUTURE INTERESTS |
-|:---|:---|:---|
-| Python OOP | Pandas | Generative AI |
-| Machine Learning | Statistics | Large Language Models |
-| Python Programming | Data Visualisation | RAG |
-| APIs | Model Evaluation | Agentic AI |
+\<div align="center">
 
-*An evolving learning roadmap, documenting what I'm working towards.*
+### Programming Languages
 
----
+\<img src="[https://skillicons.dev/icons?i=python,c,cpp,java&theme=dark](https://skillicons.dev/icons?i=python,c,cpp,java\&theme=dark)" />
 
-## GITHUB ACTIVITY
+### Web Development
 
-<div align="center">
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,nextjs\&theme=dark)" />
 
-<img height="165"
-src="https://github-readme-stats.vercel.app/api?username=Nakshatravijayvargi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
-alt="GitHub statistics" />
+### Tools & Platforms
 
-<img height="165"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nakshatravijayvargi&layout=compact&hide_border=true&theme=transparent"
-alt="Most used languages" />
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,arduino\&theme=dark)" />
 
-</div>
+\<br/>
+
+**Also exploring:** NumPy · Streamlit · REST APIs · Open-Meteo API
+
+\</div>
 
 ---
 
-## BEYOND THE SCREEN
+## 🧭 THE LEARNING JOURNEY
 
-Outside technology, I enjoy music, learning the flute, photography and exploring creative ideas.
+Not everything needs to be mastered overnight. Here's what I'm working towards.
 
-I believe curiosity is what keeps good engineers moving forward.
+\<table> \<tr> \<td width="33%" valign="top">
+
+\<h3>🟣 CURRENTLY LEARNING\</h3>
+
+- Python OOP
+- Machine Learning coursework
+- Python programming
+- APIs and problem-solving
+
+\</td> \<td width="33%" valign="top">
+
+\<h3>🔵 NEXT ON THE ROADMAP\</h3>
+
+- Pandas
+- Matplotlib
+- Seaborn
+- Statistics and probability
+- Model evaluation
+
+\</td> \<td width="33%" valign="top">
+
+\<h3>🟢 FUTURE EXPLORATION\</h3>
+
+- Generative AI
+- Large Language Models
+- Retrieval-Augmented Generation
+- Agentic AI
+- MLOps
+
+\</td>
+\</tr>
+\</table>
+
+*This is a living roadmap reflecting my learning journey, not a list of claimed proficiencies.*
 
 ---
 
-<div align="center">
+## 📊 GITHUB ACTIVITY
 
-### LET'S BUILD SOMETHING MEANINGFUL.
+\<div align="center">
 
-[Portfolio](https://nvv-portfolio.vercel.app/) &nbsp; · &nbsp;
-[LinkedIn](https://www.linkedin.com/in/nakshatravijayvargi/) &nbsp; · &nbsp;
-[GitHub](https://github.com/Nakshatravijayvargi)
+\<a href="[https://github.com/Nakshatravijayvargi](https://github.com/Nakshatravijayvargi)"> \<img width="90%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nakshatravijayvargi&theme=tokyonight](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nakshatravijayvargi\&theme=tokyonight)" alt="GitHub contribution summary" /> \</a>
 
-<br/>
+\<br/>\<br/>
 
-**THINK. BUILD. EXPERIMENT. REPEAT.**
+\<img src="[https://img.shields.io/badge/OPEN%20SOURCE-Exploring%20and%20Building-7957FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/OPEN%20SOURCE-Exploring%20and%20Building-7957FF?style=for-the-badge\&logo=github\&logoColor=white)" />
 
-</div>
+\</div>
+
+---
+
+## 🎵 BEYOND THE SCREEN
+
+Code isn't the only thing I enjoy.
+
+- 🎶 Learning and playing the flute.
+- 📸 Photography and creative experimentation.
+- 🏏 Sports and discovering new interests.
+- 💡 Exploring ideas and building things from scratch.
+
+I believe creativity, curiosity and consistency make better engineers.
+
+---
+
+\<div align="center">
+
+## LET'S BUILD SOMETHING MEANINGFUL.
+
+\<a href="[https://nvv-portfolio.vercel.app/](https://nvv-portfolio.vercel.app/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-Visit%20NVV-7957FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Visit%20NVV-7957FF?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
+
+\<a href="[https://www.linkedin.com/in/nakshatravijayvargi/](https://www.linkedin.com/in/nakshatravijayvargi/)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+
+\<a href="mailto\:nakshatra.vijay.vargi27\@gmail.com">
+\<img src="[https://img.shields.io/badge/EMAIL-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Say%20Hello-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=130&color=0:00C6FF,50:7957FF,100:5429D8&section=footer&text=THINK.%20BUILD.%20EXPERIMENT.%20REPEAT.&fontSize=20&fontColor=FFFFFF&fontAlignY=65](https://capsule-render.vercel.app/api?type=waving\&height=130\&color=0:00C6FF,50:7957FF,100:5429D8\&section=footer\&text=THINK.%20BUILD.%20EXPERIMENT.%20REPEAT.\&fontSize=20\&fontColor=FFFFFF\&fontAlignY=65)" />
+
+\</div>
