@@ -1,40 +1,49 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:5429D8,45:7957FF,100:00C6FF&text=NAKSHATRA%20VIJAY%20VARGI&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20ENGINEER%20%7C%20DEVELOPER%20%7C%20BUILDER&descSize=17&descAlignY=60&animation=fadeIn" />
+<!-- ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:5429D8,45:7957FF,100:00C6FF&text=NAKSHATRA%20VIJAY%20VARGI&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20ENGINEER%20%7C%20DEVELOPER%20%7C%20BUILDER&descSize=17&descAlignY=60&animation=fadeIn" />
 
 <br/>
 
+<!-- SOCIAL BUTTONS -->
 <a href="https://nvv-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-7957FF?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-7957FF?style=for-the-badge" />
 </a>
 <a href="https://www.linkedin.com/in/nakshatravijayvargi/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:nakshatra.vijay.vargi27@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=750&lines=Turning+ideas+into+working+products.;Exploring+Artificial+Intelligence.;Building+with+curiosity+and+purpose.;Think.+Build.+Experiment.+Repeat." alt="Animated introduction" />
+<!-- TYPING ANIMATION -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=750&lines=Turning+ideas+into+working+products.;Exploring+Artificial+Intelligence.;Building+with+curiosity+and+purpose.;Think.+Build.+Experiment.+Repeat." alt="Typing animation" />
 
 </div>
 
 <br/>
 
+<!-- INTRODUCTION -->
 <table>
 <tr>
 <td width="65%" valign="middle">
 
 ## Hey, I'm Nakshatra 👋
 
-I'm an AI/ML enthusiast and developer pursuing Computer Science Engineering at **Woxsen University**.
+I'm an **AI/ML Engineer, Developer and Builder** passionate about creating technology that solves meaningful problems.
 
-I enjoy turning ideas into working applications, experimenting with emerging technologies and exploring how intelligent systems can solve real-world problems.
+Currently pursuing Computer Science Engineering with a specialisation in Artificial Intelligence and Machine Learning at **Woxsen University**.
 
-My interests span Artificial Intelligence, Machine Learning, Computer Vision and software development.
+I enjoy turning ideas into working applications, experimenting with emerging technologies and exploring intelligent systems.
 
-I believe in learning by building, experimenting and continuously improving.
+My interests include:
+
+- Artificial Intelligence & Machine Learning
+- Computer Vision
+- Software Development
+- Research & Innovation
 
 **My philosophy:** Think. Build. Experiment. Repeat.
 
@@ -42,7 +51,11 @@ I believe in learning by building, experimenting and continuously improving.
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./assets/github.portrait.jpg" width="260" alt="Nakshatra Vijay Vargi presenting the REVA project" />
+<img
+src="https://raw.githubusercontent.com/Nakshatravijayvargi/Nakshatravijayvargi/main/assets/github.potrait.jpg"
+width="260"
+alt="Nakshatra Vijay Vargi presenting the REVA project"
+/>
 
 <br/><br/>
 
@@ -54,7 +67,9 @@ I believe in learning by building, experimenting and continuously improving.
 
 ---
 
-## 🎓 THE ACADEMIC SIDE
+## 🎓 ACADEMIC JOURNEY
+
+<div align="center">
 
 <table>
 <tr>
@@ -73,21 +88,23 @@ I believe in learning by building, experimenting and continuously improving.
 <td align="center" width="33%">
 
 <h1>2029</h1>
-<strong>Expected Graduation</strong>
+<strong>Graduation</strong>
 
 </td>
 </tr>
 </table>
 
-**Degree:** B.Tech Computer Science Engineering  
-**Specialisation:** Artificial Intelligence & Machine Learning  
-**University:** Woxsen University
+**B.Tech Computer Science Engineering**  
+Artificial Intelligence & Machine Learning  
+Woxsen University
+
+</div>
 
 ---
 
 ## 🚀 SELECTED PROJECTS
 
-Things I've built, researched and experimented with.
+*Ideas, experiments and solutions I've worked on.*
 
 <table>
 <tr>
@@ -111,12 +128,12 @@ An independently developed weather intelligence application bringing weather inf
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/API-7957FF?style=flat-square" />
+<img src="https://img.shields.io/badge/REST_API-7957FF?style=flat-square" />
 
 <br/><br/>
 
 <a href="https://atmos-weather-intelligence.streamlit.app/">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-7957FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT-7957FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 </td>
@@ -205,17 +222,23 @@ An IoT-based prototype designed to address overflowing dustbins through automate
 
 <img src="https://skillicons.dev/icons?i=python,c,cpp,java&theme=dark" />
 
+<br/><br/>
+
 ### Web Development
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs&theme=dark" />
+
+<br/><br/>
 
 ### Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark" />
 
-<br/>
+<br/><br/>
 
-**Additional Technologies:** NumPy · Streamlit · REST APIs · Open-Meteo API
+**Additional Technologies**
+
+NumPy · Streamlit · REST APIs · Open-Meteo API
 
 </div>
 
@@ -233,7 +256,8 @@ An IoT-based prototype designed to address overflowing dustbins through automate
 - Python OOP
 - Machine Learning coursework
 - Python programming
-- APIs and problem solving
+- APIs
+- Problem solving
 
 </td>
 
@@ -244,7 +268,7 @@ An IoT-based prototype designed to address overflowing dustbins through automate
 - Pandas
 - Matplotlib
 - Seaborn
-- Statistics and Probability
+- Statistics & Probability
 - Model Evaluation
 
 </td>
@@ -264,7 +288,11 @@ An IoT-based prototype designed to address overflowing dustbins through automate
 </tr>
 </table>
 
-*Always learning, experimenting and moving forward. This roadmap reflects my learning journey, not claimed professional proficiency.*
+<div align="center">
+
+*Always learning. Always experimenting. Always building.*
+
+</div>
 
 ---
 
@@ -280,7 +308,7 @@ An IoT-based prototype designed to address overflowing dustbins through automate
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/OPEN_SOURCE-Exploring%20%26%20Building-7957FF?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/OPEN_SOURCE-Exploring_&_Building-7957FF?style=for-the-badge&logo=github&logoColor=white" />
 
 </div>
 
@@ -301,7 +329,9 @@ I believe creativity and curiosity are just as important as technical knowledge.
 
 <div align="center">
 
-<h2>LET'S BUILD SOMETHING MEANINGFUL.</h2>
+## LET'S BUILD SOMETHING MEANINGFUL.
+
+<br/>
 
 <a href="https://nvv-portfolio.vercel.app/">
 <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-7957FF?style=for-the-badge&logo=vercel&logoColor=white" />
@@ -312,11 +342,11 @@ I believe creativity and curiosity are just as important as technical knowledge.
 </a>
 
 <a href="mailto:nakshatra.vijay.vargi27@gmail.com">
-<img src="https://img.shields.io/badge/SEND_ME_AN_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/SAY_HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:00C6FF,50:7957FF,100:5429D8&section=footer&text=THINK.%20BUILD.%20EXPERIMENT.%20REPEAT.&fontSize=21&fontColor=FFFFFF&fontAlignY=65" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:00C6FF,50:7957FF,100:5429D8&section=footer&text=THINK.%20BUILD.%20EXPERIMENT.%20REPEAT.&fontSize=21&fontColor=FFFFFF&fontAlignY=65" />
 
 </div>
